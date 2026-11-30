@@ -48,4 +48,11 @@ Vaihdoin käyttäjänimeni ja spostini oikeiksi komennoilla (git config --global
 <img width="239" height="20" alt="image" src="https://github.com/user-attachments/assets/9049cf29-92b3-4ef6-a877-5d8c496e03fe" />
 
 
-E)
+E) Gitanbile
+Alustin ansiblelle git varaston ja tallensin nykyiset tiedostot ja committasin
+
+<img width="434" height="318" alt="image" src="https://github.com/user-attachments/assets/85723762-b312-4066-bd6a-b9ddb2e303fa" />
+
+<img width="350" height="29" alt="image" src="https://github.com/user-attachments/assets/354fc9b1-7fda-4e29-a41d-e4db4dbb6ac7" />
+
+
