@@ -22,7 +22,17 @@ Sen jälkeen suoritin tarvittavat komennot "git add . git commit git push"
 
 Lopuksi tarkistin githubista että muutos näkyy README kansiossa
 
-C)
+C) DOH!
+Tein README kansioon virheellisen muutoksen
+
+<img width="364" height="202" alt="image" src="https://github.com/user-attachments/assets/577b0d24-3e21-44eb-80a9-4c03091a914e" />
+
+Sitten poistin muutoksen git reset --hard komennolla
+
+<img width="337" height="128" alt="image" src="https://github.com/user-attachments/assets/11efad29-029c-4ee1-b37a-21fc243d3e6c" />
+
+Lopuksi tarkistin muutokset git status ja cat komennoilla
+
 
 D)
 
