@@ -1,4 +1,15 @@
 X) Lue ja Tiivistä
+Chacon and Straub 2014: Pro Git, 2ed: 1.3 Getting Started - What is Git?
+  - Git tallentaa jokaisessa commitissa tilannevedoksen kakista tiedostoista pelkkien erojen sijaan.
+  - Koko projektin historia on omalla koneella
+  - Kolme tilaa, muokattu, merkitty seuraavaan kommittiin tai tallennettu
+
+Gitin käyttö on lähinnä 'git add --all && git commit; git pull && git push'
+  - gi add --all lisää kaikki hakemiston muutokset odottamaan committia
+  - && ja operaattori
+  - git commit tallentaa tilannevedokseksi
+  - ; komento erotin, suorittaa seuraavan komennon aina riipuumatta edellisen komennon tuloksesta
+  - git pull ja push : pull hakee uudet muutokset ja push lähettää muutokset
 
 A) Online
 Loin uuden repositoryn githubiin
