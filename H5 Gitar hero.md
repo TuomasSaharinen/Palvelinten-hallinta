@@ -34,6 +34,18 @@ Sitten poistin muutoksen git reset --hard komennolla
 Lopuksi tarkistin muutokset git status ja cat komennoilla
 
 
-D)
+D) Tukki
+Varastoni loki tiedot sain tarkasteluun git log --patch komennolla
+
+<img width="478" height="310" alt="image" src="https://github.com/user-attachments/assets/fe975941-d843-49a3-b088-7a1f830b9018" />
+
+Lokista näkee että README.md tiedostoon lisäsin tyhjän rivin sekä "tämä muutos tehty linuxilla!". Ne ovat merkitty vihreällä + merkillä
+Initial commit oli kun varastoon luotiin licenssi tiedosto.
+
+
+Vaihdoin käyttäjänimeni ja spostini oikeiksi komennoilla (git config --global user.name ja user.email)
+
+<img width="239" height="20" alt="image" src="https://github.com/user-attachments/assets/9049cf29-92b3-4ef6-a877-5d8c496e03fe" />
+
 
 E)
