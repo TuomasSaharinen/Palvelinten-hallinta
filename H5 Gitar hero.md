@@ -53,6 +53,16 @@ Alustin ansiblelle git varaston ja tallensin nykyiset tiedostot ja committasin
 
 <img width="434" height="318" alt="image" src="https://github.com/user-attachments/assets/85723762-b312-4066-bd6a-b9ddb2e303fa" />
 
-<img width="350" height="29" alt="image" src="https://github.com/user-attachments/assets/354fc9b1-7fda-4e29-a41d-e4db4dbb6ac7" />
+Tein muutoksen caddyn vastaustekstiin jonka jälkeen ajoin playbookin muutoksen testaamiseksi ja tarkistin myös curl komennolla
+
+<img width="578" height="262" alt="image" src="https://github.com/user-attachments/assets/2a0a828a-ee13-4c79-92f6-4f8ed0f0824a" />
+
+<img width="443" height="138" alt="image" src="https://github.com/user-attachments/assets/3c5cea31-75a3-4e95-9044-d0dd1edea3be" />
+
+Ja sitten muutokset näkyvät lokissa
+
+<img width="356" height="122" alt="image" src="https://github.com/user-attachments/assets/cfce60cc-cf22-4c31-844a-bfec54042fa4" />
+
+
 
 
